@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <!-- Google AdSense Script -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #555;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+        .container {
+            padding: 20px;
+        }
+        .ad {
+            margin: 20px 0;
+            text-align: center;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Website</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Top Ad -->
+    <div class="ad">
+        <!-- Yaha Ad Code Paste karo -->
+        <p>Ad Space (Top Banner)</p>
+    </div>
+
+    <h2>Welcome</h2>
+    <p>Yeh meri website hai.</p>
+
+    <!-- Middle Ad -->
+    <div class="ad">
+        <p>Ad Space (In Content)</p>
+    </div>
+
+    <p>Yahan aur content aayega...</p>
+
+    <!-- Bottom Ad -->
+    <div class="ad">
+        <p>Ad Space (Bottom)</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
